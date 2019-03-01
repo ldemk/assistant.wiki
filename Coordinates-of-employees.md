@@ -27,6 +27,8 @@
 |Rubie | Soldner |    '421'  |    kitchen_1 |   1.54 |  -11.1
 |Maxwell | Reading |  '422'  |    408_1  |  1.34 |  -13.6
 |Louie | Fuselier |   '423'  |    408_2_near  |  5.43 |  -13
+|Lidiia | Romanenko |   '424'  |    divanchiki_1  |  2.68 |  -18.2
+|Home | Divanchiki |   '425'  |    divanchiki_2  |  8.34 |  -14.3
 
 **UCU** <br />
 
